@@ -1,3 +1,21 @@
+## Citation
+
+If you find this repository or the associated work useful, please consider citing our paper:
+
+```bibtex
+@article{gunzel2026squidle,
+  title   = {Harnessing the power of {Squidle+} to develop flexible machine learning models},
+  author  = {Günzel, Leonard and Monk, Jacquomo and Jackett, Chris and Friedman, Ariell and Bastiaansen, Ashlee and Najafi, Ardalan and García Ortiz, Alberto and Barrett, Neville},
+  journal = {Marine Environmental Research},
+  volume  = {216},
+  pages   = {107888},
+  year    = {2026},
+  issn    = {0141-1136},
+  doi     = {10.1016/j.marenvres.2026.107888},
+  url     = {https://www.sciencedirect.com/science/article/pii/S0141113626000577}
+}
+```
+
 # Code relating to the paper Harnessing the power of SQUIDLE+ to develop flexible machine learning models
 This code uses PyTorch to train an inception_v3 model on a dataset created using the Squidle translation tool. Last successful test with Python 3.11.4. Packages can be installed with requirements.txt, please be aware of which system (CPU/GPU) you are using when installing PyTorch (https://pytorch.org/).
 
